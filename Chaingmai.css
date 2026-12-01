@@ -1,0 +1,10 @@
+h1{ color: rgb(253, 219, 152);}
+.text_OwO{ color: rgb(255, 217, 127);}
+.box {
+    width: 200px;
+    padding: 20px;
+    border: 5px solid navy ;
+    border: 5px (solid navy);
+    margin: 15px ;
+    background-color: rgb(144, 76, 255);
+}
