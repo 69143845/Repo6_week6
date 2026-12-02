@@ -1,5 +1,6 @@
 # Repo6_week6
 #69143845
+
 1.เข้ารหัสนักศึกษา
 2.เข้า github
 3.โหลด gidhub desktop
