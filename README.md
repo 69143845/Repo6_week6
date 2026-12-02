@@ -1,4 +1,17 @@
 # Repo6_week6
 #69143845
-file:///C:/Users/Administrator/Documents/GitHub/Repo6_week6/Index.html
+1.เข้ารหัสนักศึกษา
+2.เข้า github
+3.โหลด gidhub desktop
+4.กด clone งาน
+5. เขียนโค้ด
+6.หารูปโหลดลงไฟล์ 
+7.ใส่ลิงค์แผนที่
+8.อัปgibhub desktop ลง github
+9.เข้า netlify (เกิดปัญหาของระบบ โดยเพราะเป็นบัญชีโรงเรียนรวมเลยของฟรีหมดและใช้งานไม่ได้และทางระบบบังคับอัปเดตเสียเงินจำนวน9฿ดอลทำให้ต้องเปลี่ยนไปใช้ตัวอื่น)
+10.ลองใช้เว็ปอื่น
+
+
+
+linl: file:///C:/Users/Administrator/Documents/GitHub/Repo6_week6/Index.html
 ez
