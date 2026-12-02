@@ -1,10 +1,15 @@
 h1{ color: rgb(224, 191, 0);}
 .text_OwO{ color: rgb(255, 186, 25);}
+
+.text_Uwu{color: gold;}
+
+.text_TwT{color: orangered;}
+
 .box {
-    width: 200px;
+    width: 175px;
     padding: 20px;
     border: 5px solid rgb(178, 233, 255) ;
     border: 5px (solid rgb(119, 205, 255));
     margin: 15px ;
-    background-color: rgb(144, 76, 255);
+    background-color: rgb(188, 242, 255);
 }
