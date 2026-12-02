@@ -3,13 +3,28 @@ h1{ color: rgb(224, 191, 0);}
 
 .text_Uwu{color: gold;}
 
-.text_TwT{color: orangered;}
+.text_TwT{color: rgb(127, 34, 0);}
+
+.text_OwU{ color: black;}
 
 .box {
     width: 175px;
-    padding: 20px;
-    border: 5px solid rgb(178, 233, 255) ;
-    border: 5px (solid rgb(119, 205, 255));
+    padding: 15px;
+    border: 5px solid rgb(86, 221, 255);
     margin: 15px ;
-    background-color: rgb(188, 242, 255);
-}
+    background-color: rgb(188, 242, 255); }
+     
+    .box_1 {
+        width: 250px;
+        padding: 15px;
+        border: 5px solid rgb(188, 242, 255);
+        margin: 15px ;
+        background-color: rgb(255, 237, 188); }
+
+          .box_2 {
+        width: 250px;
+        padding: 15px;
+        border: 5px solid rgb(255, 230, 0);
+        margin: 15px ;
+        background-color: rgb(255, 220, 124); }
+        
